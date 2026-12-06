@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:37:00.609Z",
+  "updated_at": "2026-12-06T17:33:45.458Z",
   "count": 30,
   "items": [
     {
@@ -408,7 +408,7 @@
       "volume": null,
       "turnover": null,
       "turnover_rate": null,
-      "pe": 66.13
+      "pe": 58.51
     },
     {
       "date": "2026-09-29",
@@ -510,7 +510,7 @@
       "volume": null,
       "turnover": null,
       "turnover_rate": null,
-      "pe": 48.44
+      "pe": 47.83
     }
   ]
 }
